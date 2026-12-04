@@ -1,16 +1,24 @@
-## Hi there 👋
+# Roham Pilpayeh
 
-<!--
-**Rohampilpayeh/Rohampilpayeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Linux tools, desktop apps, and practical AI experiments
 
-Here are some ideas to get you started:
+I build useful software with a focus on Linux, simple interfaces, and local-first AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [PlasmaClean](https://github.com/Rohampilpayeh/PlasmaClean)
+A lightweight KDE Plasma system cleaner that helps reclaim disk space by cleaning caches, old logs, thumbnails, trash, package caches, and unused packages.
+
+**Built with:** Python, PySide6, Qt, and Nuitka.
+
+## Also developing
+
+**Veyra / Lp-LLM** — a local AI desktop assistant for Linux, PC, and gaming, with system monitoring and an Electron interface. Currently in private development.
+
+## Tools I work with
+
+Python · PySide6 · Qt · Electron · React · FastAPI · PyTorch
+
+## Current focus
+
+Building practical tools, improving them through real feedback, and learning by shipping small projects.
