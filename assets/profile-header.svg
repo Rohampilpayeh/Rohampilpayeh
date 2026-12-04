@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Roham Pilpayeh — Linux, desktop software, local AI</title>
+  <desc id="desc">A dark editorial header with a saffron accent and the Persian phrase clean, simple, useful.</desc>
+  <rect width="1200" height="320" rx="24" fill="#101214"/>
+  <rect x="56" y="54" width="8" height="212" rx="4" fill="#F2A93B"/>
+  <circle cx="1080" cy="76" r="94" fill="#181C20"/>
+  <circle cx="1080" cy="76" r="54" fill="none" stroke="#F2A93B" stroke-width="2"/>
+  <path d="M1040 76h80M1080 36v80" stroke="#F2A93B" stroke-width="2" opacity=".65"/>
+  <text x="96" y="100" fill="#F2A93B" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="5">ROHAM PILPAYEH</text>
+  <text x="92" y="172" fill="#F5F3EE" font-family="Arial, sans-serif" font-size="52" font-weight="700">Small tools. Real uses.</text>
+  <text x="96" y="218" fill="#AEB6BF" font-family="Arial, sans-serif" font-size="23">Linux utilities · Desktop software · Local AI</text>
+  <text x="96" y="262" fill="#D7C9B4" font-family="Tahoma, Arial, sans-serif" font-size="21">تمیز، ساده، کاربردی</text>
+</svg>
